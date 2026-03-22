@@ -13,6 +13,7 @@
 # testing
 /coverage
 
+sym.txt 
 # next.js
 /.next/
 /out/
